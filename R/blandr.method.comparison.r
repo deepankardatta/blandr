@@ -42,7 +42,7 @@ blandr.method.comparison <- function(method1, method2, sig.level = 0.95) {
     intercept <- as.numeric(intercept)
 
     # Plot as described by Bland-Altman in 1986
-    plot(comparison.data$method2, comparison.data$method1, main = "Plot of two methods with line of equality",
+    plot(comparison.data$method1, comparison.data$method2, main = "Plot of two methods with line of equality",
         xlab = "Method 1", ylab = "Method 2")
     # Line of equality
     abline(0, 1, lty = 2)
